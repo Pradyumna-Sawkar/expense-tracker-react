@@ -37,7 +37,7 @@ function App() {
   return (
     <>
         <div className='min-h-screen bg-gray-100 flex justify-center py-10'>
-          <div className='w-full max-w-md px-4 '>
+          <div className='w-full max-w-md px-4 space-y-6'>
                       <h1 className='font-bold text-4xl text-center my-3'>Expense Tracker</h1>
                       <Summary transactions={transactions}/>
 
